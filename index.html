@@ -38,6 +38,9 @@
     .np-toast-wrap { bottom: 80px; }
     @media (min-width: 768px) { .np-toast-wrap { bottom: 32px; } }
 
+    .tool-nav-scroll::-webkit-scrollbar { display: none; }
+    .tool-nav-scroll { -ms-overflow-style: none; scrollbar-width: none; }
+
     /* 스크립트 출력 스타일 */
     .script-box {
       background: #fff4f1;
@@ -115,6 +118,36 @@
   </div>
 </header>
 
+
+<!-- ══════════════════════════════════════════
+     AI 도구 빠른 이동
+══════════════════════════════════════════ -->
+<div class="bg-neutral-0 border-b border-neutral-200" style="flex-shrink:0;">
+  <div class="tool-nav-scroll overflow-x-auto">
+    <div class="flex items-center gap-2 px-4 md:px-6 py-3 w-max md:w-auto md:max-w-content md:mx-auto">
+      <button class="np-chip">
+        <i data-lucide="mic" class="w-4 h-4 shrink-0"></i>
+        AI 모의 면접
+      </button>
+      <button class="np-chip np-chip-active" aria-current="page">
+        <i data-lucide="pencil-line" class="w-4 h-4 shrink-0"></i>
+        AI 자기소개
+      </button>
+      <button class="np-chip">
+        <i data-lucide="building-2" class="w-4 h-4 shrink-0"></i>
+        AI 기업 브리핑
+      </button>
+      <button class="np-chip">
+        <i data-lucide="camera" class="w-4 h-4 shrink-0"></i>
+        AI 증명사진
+      </button>
+      <button class="np-chip">
+        <i data-lucide="shirt" class="w-4 h-4 shrink-0"></i>
+        AI 복장 점검
+      </button>
+    </div>
+  </div>
+</div>
 
 <!-- ══════════════════════════════════════════
      채팅 레이아웃
